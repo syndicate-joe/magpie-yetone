@@ -1,0 +1,29 @@
+{
+  "summary": "Agent 页接入 OpenClaw：新增官方彩色图标与「安装其他 Agent」中的官方安装脚本，并在接入面板里加入主模型与有序降级模型的编辑器（选模型、添加、上移、删除即保存）。",
+  "scenes": [
+    {
+      "title": "OpenClaw 的安装入口",
+      "shots": [
+        {
+          "file": "01-agents-install-folded.png",
+          "caption": "Agent 页下方折叠着的「安装其他 Agent」入口",
+          "width": 2168
+        },
+        {
+          "file": "02-openclaw-install-entry.png",
+          "caption": "展开后的安装列表中 OpenClaw 的图标与安装脚本",
+          "width": 2168
+        }
+      ]
+    }
+  ],
+  "video": "preview.mp4",
+  "poster": "poster.png",
+  "errors": [],
+  "leak": false,
+  "skipped": null,
+  "mismatch": "",
+  "unseen": "本沙盒没有 OpenClaw 的配置（~/.openclaw），OpenClaw 的 Agent 行与接入面板不会出现，因此录不到「配置模型」里的主模型选择、添加/上移/删除降级模型以及保存失败的行内提示；这些控件位于点击 OpenClaw 行「详情」展开的面板中。",
+  "interactive": true,
+  "pages": 1
+}
